@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Juego de BlackJack (21) - Diviértete jugando contra la computadora" />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="/styles.css">
+    <title>BlackJack - Juego de 21</title>
+  </head>
+  <body>
+    <!-- Encabezado del juego -->
+    <header class="titulo">
+      <h1>BlackJack</h1>
+    </header>
+
+    <!-- Controles del juego -->
+    <div class="row mt-2">
+      <div class="col text-center">
+        <button id="btnNuevo" class="btn btn-danger">Nuevo Juego</button>
+        <button id="btnPedir" class="btn btn-primary">Pedir Carta</button>
+        <button id="btnDetener" class="btn btn-primary">Detener</button>
+      </div>
+    </div>
+
+    <!-- Área del jugador -->
+    <div class="row container">
+      <div class="col">
+        <h2>Jugador 1 - <small>0</small></h2>
+        <div id="jugador-cartas">
+          <!-- Las cartas del jugador se mostrarán aquí dinámicamente -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Área de la computadora -->
+    <div class="row container">
+      <div class="col">
+        <h2>Computadora - <small>0</small></h2>
+        <div id="computadora-cartas">
+          <!-- Las cartas de la computadora se mostrarán aquí dinámicamente -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Importar el módulo del juego como módulo ES6 -->
+    <script type="module" src="/juego.js"></script>
+  </body>
+</html>

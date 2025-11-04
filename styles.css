@@ -1,0 +1,92 @@
+/**
+ * Estilos para el juego de BlackJack
+ * 
+ * Este archivo contiene todos los estilos CSS necesarios para la interfaz del juego.
+ */
+
+/* Reset y estilos base */
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #2f4f30; /* Verde oscuro estilo casino */
+    color: white;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Encabezado del juego */
+.titulo {
+    text-align: center;
+    background-color: #000000;
+    color: white;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+}
+
+.titulo h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Estilos para las cartas */
+.carta {
+    position: relative;
+    width: 150px;
+    left: 100px;
+    margin-left: -75px;
+    transition: transform 0.3s ease;
+}
+
+/* Efecto hover en las cartas (mejora la UX) */
+.carta:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+/* Contenedores de cartas */
+#computadora-cartas, 
+#jugador-cartas {
+    height: 230px;
+    min-height: 230px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px 0;
+}
+
+/* Responsive: ajustar tamaño de cartas en pantallas pequeñas */
+@media (max-width: 768px) {
+    .carta {
+        width: 120px;
+        left: 80px;
+        margin-left: -60px;
+    }
+    
+    #computadora-cartas, 
+    #jugador-cartas {
+        height: 180px;
+        min-height: 180px;
+    }
+    
+    .titulo h1 {
+        font-size: 24px;
+    }
+}
+
+/* Mejoras visuales para los botones */
+.btn {
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
